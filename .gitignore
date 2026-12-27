@@ -35,3 +35,5 @@ Build/*
 packages/*
 .vs*/
 Builds/Current/*
+build-wasm/
+dist-web/

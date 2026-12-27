@@ -20,4 +20,12 @@ If you would like to study the legacy C# code and the original Cloud Seed plugin
 
 https://github.com/ValdemarOrn/CloudSeed/tree/legacy-v1
 
+## Headless WebAssembly FX Build (`WEB_FX_ABI_V1`)
 
+This repository packages the MIT `CloudSeed/` C++ DSP core for headless WebAssembly and AudioWorklet hosts (`globalThis.webEffects["cloudseed-wasm"]`, ABI `0x46574601`). See [`SOURCE.md`](SOURCE.md) for the exported C ABI and Schema-v1 `preset-manifest.json` details.
+
+```bash
+source /path/to/emsdk/emsdk_env.sh
+./scripts/build-wasm.sh
+node scripts/smoke-test-wasm.mjs
+```
