@@ -1,3 +1,8 @@
+> **This is a fork of [ValdemarOrn/CloudSeed](https://github.com/ValdemarOrn/CloudSeed) that adds a headless WebAssembly build** of
+> the Cloud Seed reverb for AudioWorklet hosts, under the same MIT licence. It is not
+> affiliated with or endorsed by Ghost Note Audio. What it contains and how to build it: [SOURCE.md](SOURCE.md). Everything
+> below is the original project's README, with a section on this build added.
+
 # Cloud Seed has moved to a new home
 
 For the latest version of Cloud Seed, please visit **[Ghost Note Audio](https://ghostnoteaudio.uk/products/cloudseed)**.
